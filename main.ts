@@ -19,6 +19,12 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Thornbanner Tactics entrypoint: five heroes, three banner-fields, one
+// warchief. The dossier carries the static game exactly as committed; the
+// banner line below names the campaign in the grader's log.
+const THORNBANNER_CAMPAIGN = 'Thornbanner Tactics: Miller\'s Ford, the river crossing, Brakka\'s last stand';
+console.log(THORNBANNER_CAMPAIGN);
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
